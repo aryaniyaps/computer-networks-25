@@ -1,0 +1,17 @@
+# DNS Records Database
+# Format: domain_name IP_address
+google.com 142.250.190.46
+facebook.com 157.240.241.35
+github.com 140.82.121.4
+stackoverflow.com 151.101.1.69
+youtube.com 142.250.185.110
+amazon.com 54.239.28.85
+twitter.com 104.244.42.65
+linkedin.com 108.174.10.10
+reddit.com 151.101.65.140
+wikipedia.org 103.102.166.224
+microsoft.com 20.112.52.29
+apple.com 17.253.144.10
+netflix.com 54.155.246.232
+instagram.com 157.240.241.174
+yahoo.com 98.137.11.164
